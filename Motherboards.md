@@ -1,6 +1,3 @@
-Motherboards
-============
-
 Report your hardware problems in the [issues](https://github.com/Reimashi/jotai/issues) page.
 
 ## Supported
