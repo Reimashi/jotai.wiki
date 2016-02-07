@@ -25,7 +25,7 @@ Report your hardware problems in the [issues](https://github.com/Reimashi/jotai/
         <td>M5A97 R2.0</td>
         <td>Yes</td>
         <td>Yes</td>
-        <td>?</td>
+        <td>Yes</td>
         <td>?</td>
     </tr>
 </tbody>
